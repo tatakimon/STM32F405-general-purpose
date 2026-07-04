@@ -1,0 +1,671 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "cffb01c9-505e-47d0-9d67-1d40211d8742")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 141.605 74.295 0)
+		(effects
+			(font
+				(size 7.493 7.493)
+				(thickness 1.4986)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1257e138-d6a6-4d3b-9600-d67c8ada2fe5")
+	)
+	(text "Sensors"
+		(exclude_from_sim no)
+		(at 69.215 117.475 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(thickness 0.4978)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "1ba4ad4c-7a51-4f6b-abfb-b56c99ed4e3e")
+	)
+	(text "3"
+		(exclude_from_sim no)
+		(at 78.105 138.43 0)
+		(effects
+			(font
+				(size 7.493 7.493)
+				(thickness 1.4986)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "21751b3c-6470-49c8-b9bf-05af900020f4")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 132.715 53.975 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(thickness 0.4978)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3883d46b-727c-42ac-8e4b-c3e67eec8a72")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 69.215 53.975 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(thickness 0.4978)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9937abf0-5026-42e6-aa4f-f1a78568253c")
+	)
+	(text "4"
+		(exclude_from_sim no)
+		(at 140.97 139.065 0)
+		(effects
+			(font
+				(size 7.493 7.493)
+				(thickness 1.4986)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a21d1cb6-7f53-45e6-9614-1d03c0e403d9")
+	)
+	(text "Connectors"
+		(exclude_from_sim no)
+		(at 132.715 117.475 0)
+		(effects
+			(font
+				(size 2.4892 2.4892)
+				(thickness 0.4978)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a656572b-2ee2-494f-940d-6fb7367405f5")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 78.105 74.295 0)
+		(effects
+			(font
+				(size 7.493 7.493)
+				(thickness 1.4986)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b49fb521-8191-4f98-8dc2-8bdbd6019b9b")
+	)
+	(text "Little Brain"
+		(exclude_from_sim no)
+		(at 17.145 31.75 0)
+		(effects
+			(font
+				(size 7.493 7.493)
+				(thickness 1.4986)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "cdd1c174-e03a-472a-a7b1-91786e9e40e0")
+	)
+	(polyline
+		(pts
+			(xy 190.5 57.15) (xy 190.5 82.55)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "7de0a273-4f6a-4dd5-aebd-991d77638f96")
+	)
+	(polyline
+		(pts
+			(xy 190.5 82.55) (xy 210.82 82.55)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "a57e198b-b627-40b2-962c-0eb6cabc455a")
+	)
+	(polyline
+		(pts
+			(xy 210.82 82.55) (xy 210.82 57.15)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "d6315b84-c132-4f2c-85a1-fd28cb28c4d6")
+	)
+	(polyline
+		(pts
+			(xy 210.82 57.15) (xy 190.5 57.15)
+		)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(uuid "e79ab431-2a5a-445b-a141-c14bbc253ddb")
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 60.325 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005fb1aa99")
+		(property "Reference" "H1"
+			(at 196.85 59.1566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 196.85 61.468 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 194.31 60.325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 60.325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 60.325 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project ""
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 66.675 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005fb1ae5c")
+		(property "Reference" "H2"
+			(at 196.85 65.5066 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 196.85 67.818 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 194.31 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 66.675 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project ""
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 73.025 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005fb1b3b8")
+		(property "Reference" "H3"
+			(at 196.85 71.8566 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 196.85 74.168 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 194.31 73.025 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 73.025 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 73.025 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project ""
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 79.375 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00000000-0000-0000-0000-00005fb1b9e2")
+		(property "Reference" "H4"
+			(at 196.85 78.2066 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 196.85 80.518 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 194.31 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 194.31 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 194.31 79.375 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project ""
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 57.15)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00000000-0000-0000-0000-00005f83bb42")
+		(property "Sheetname" "Power"
+			(at 69.85 56.4384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 69.85 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RBoard"
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 57.15)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00000000-0000-0000-0000-00005f83bc83")
+		(property "Sheetname" "Microcontroller"
+			(at 133.35 56.4384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 133.35 83.1346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RBoard"
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 69.85 120.65)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00000000-0000-0000-0000-00005f83c004")
+		(property "Sheetname" "Sensors"
+			(at 69.85 119.9384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Sensors.kicad_sch"
+			(at 69.85 146.6346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RBoard"
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 133.35 120.65)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00000000-0000-0000-0000-00005f83c1a4")
+		(property "Sheetname" "Connectors"
+			(at 133.35 119.9384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Connectors.kicad_sch"
+			(at 133.35 146.6346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "RBoard"
+				(path "/cffb01c9-505e-47d0-9d67-1d40211d8742"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
